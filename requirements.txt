@@ -1,0 +1,16 @@
+# Diya AI Assistant Requirements
+# Core
+customtkinter>=5.2.0
+httpx>=0.27.0
+
+# Voice (optional - install for voice features)
+# vosk>=0.3.45
+# pyaudio>=0.2.13
+# pyttsx3>=2.90
+
+# Testing
+pytest>=8.0.0
+pytest-asyncio>=0.23.0
+
+# Linting
+ruff>=0.4.0
